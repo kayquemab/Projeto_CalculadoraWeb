@@ -1,4 +1,4 @@
-# 📌 Calculadora
+# 📌 Calculadora Web
 
 Calculadora web com as operações matemáticas básicas e interface moderna em tema escuro.
 
